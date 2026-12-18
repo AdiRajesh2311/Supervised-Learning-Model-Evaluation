@@ -1,0 +1,14 @@
+
+Classification: development=124, held-out=54
+Held-out row indices: [172, 65, 81, 113, 141, 16, 138, 149, 42, 114, 110, 36, 62, 8, 162, 164, 142, 79, 139, 152, 43, 3, 7, 56, 94, 117, 18, 1, 159, 112, 38, 85, 67, 154, 41, 102, 52, 33, 46, 97, 108, 93, 82, 22, 147, 100, 137, 48, 170, 123, 89, 64, 169, 10]
+Logistic regression: validation accuracy = 0.9758
+KNN k=7: validation accuracy = 0.9435
+SVM: validation accuracy = 0.9597
+Development-only baseline; held-out rows reserved for final run.
+
+Regression: development=12, held-out=6
+Held-out row indices: [2, 15, 11, 17, 13, 9]
+Dummy: validation MAE = 17.1346
+Linear: validation MAE = 2.5765
+Polynomial degree=2: validation MAE = 1.9459
+Development-only baseline; held-out rows reserved for final run.
